@@ -9,6 +9,7 @@ The analysis focuses on data cleaning, exploratory data analysis, and visual sto
 ## Dataset
 
 - Dataset: Online Retail
+- Source: [UCI Machine Learning Repository - Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
 - Records: 541,909
 - Features: 8
 - Currency: GBP (£)
